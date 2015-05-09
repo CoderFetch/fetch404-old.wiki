@@ -1,0 +1,1 @@
+Fetch404 is open-source software. Please do not release this as closed-source, because I will get very angry.
